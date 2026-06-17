@@ -1,0 +1,116 @@
+# Simple Student Management App Using React
+
+## Project Overview
+
+The Simple Student Management App is a React-based web application that allows users to manage student records. Users can view a list of students, add new students through a form, and delete existing student records. The application demonstrates the fundamental concepts of React including components, state management, event handling, and dynamic rendering.
+
+---
+
+## Objective
+
+The objective of this project is to understand the basics of React development by building a simple and interactive student management interface. The project helps in learning component-based architecture, JSX syntax, and state management using React Hooks.
+
+---
+
+## Features
+
+* Display a list of student records.
+* Add a new student using a form.
+* Delete a student from the list.
+* Dynamic UI updates without page refresh.
+* Responsive and user-friendly interface.
+
+---
+
+## Technologies Used
+
+* React.js
+* JavaScript (ES6+)
+* HTML
+* CSS
+* Vite
+
+---
+
+## Project Structure
+
+```text
+student-app/
+│
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+│
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+## Installation and Setup
+
+### Clone the Repository
+
+```bash
+git clone <repository-url>
+```
+
+### Navigate to Project Folder
+
+```bash
+cd student-app
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Run Development Server
+
+```bash
+npm run dev
+```
+
+Open the application in your browser:
+
+```text
+http://localhost:5173
+```
+
+---
+
+## Learning Outcomes
+
+Through this project, I learned:
+
+* React component structure.
+* JSX syntax and functional components.
+* State management using the useState Hook.
+* Event handling in React.
+* Dynamic rendering of lists.
+* Building interactive frontend applications.
+
+---
+
+## Future Enhancements
+
+* Edit student information.
+* Search students by name.
+* Store data using Local Storage.
+* Connect with a backend database.
+* Add student validation and filtering.
+
+---
+
+## Author
+
+**Abhishek Kumar**
+
+B.Tech CSE Student
+
+React.js Learner
